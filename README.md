@@ -209,3 +209,20 @@ version increments.
 
 See [the release setup guide](docs/RELEASING.md) for the first push, Renovate app
 installation, commit examples, and the assignment completion checklist.
+
+### Assignment Evidence
+
+Renovate CLI 44.0.0 ran against this repository and opened dependency update PRs:
+
+- [PR #1: update PyMySQL](https://github.com/tuanminhhoang/RLA-S2/pull/1)
+- [PR #2: update python-dotenv](https://github.com/tuanminhhoang/RLA-S2/pull/2)
+
+The semantic-release GitHub Actions workflow generated these releases and tags:
+
+| Required update | Release |
+| --- | --- |
+| Patch | [v1.1.1](https://github.com/tuanminhhoang/RLA-S2/releases/tag/v1.1.1) |
+| Minor | [v1.1.0](https://github.com/tuanminhhoang/RLA-S2/releases/tag/v1.1.0) |
+| Major | [v2.0.0](https://github.com/tuanminhhoang/RLA-S2/releases/tag/v2.0.0) |
+
+The changes are isolated to the [standalone release demo](examples/README.md).

@@ -54,6 +54,12 @@ write permission, so a new secret is not the usual fix.
 
 ## 2. Enable Renovate and get real update PRs
 
+For this assignment, Renovate CLI 44.0.0 was run in self-hosted mode using the
+existing GitHub login. It created [PR #1](https://github.com/tuanminhhoang/RLA-S2/pull/1)
+and [PR #2](https://github.com/tuanminhhoang/RLA-S2/pull/2). These are genuine
+Renovate-generated updates; their PR author is the account used to run the CLI.
+The hosted GitHub App is an alternative for future scheduled runs:
+
 1. Open [the Renovate GitHub App](https://github.com/apps/renovate).
 2. Install or configure it for the account that owns this repository. Choose
    **Only select repositories**, then select **RLA-S2**. A repository owner or
@@ -122,13 +128,13 @@ uses that footer to recognize a major release.
 
 ## 4. Verify and submit
 
-- [ ] The repository is public and its link opens while signed out.
-- [ ] Renovate opened dependency update PRs.
-- [ ] The initial `v1.0.0` release exists.
-- [ ] A later patch release has its Git tag and GitHub release.
-- [ ] A later minor release has its Git tag and GitHub release.
-- [ ] A later major release has its Git tag and GitHub release.
-- [ ] The corresponding **Verify and release** workflow runs passed.
+- [x] The repository is public.
+- [x] Renovate opened dependency update PRs #1 and #2.
+- [x] The initial `v1.0.0` release exists.
+- [x] Patch release `v1.1.1` has its Git tag and GitHub release.
+- [x] Minor release `v1.1.0` has its Git tag and GitHub release.
+- [x] Major release `v2.0.0` has its Git tag and GitHub release.
+- [x] The corresponding **Verify and release** workflow runs passed.
 
 Submit: <https://github.com/tuanminhhoang/RLA-S2>
 

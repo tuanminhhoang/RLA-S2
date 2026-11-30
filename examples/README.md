@@ -17,14 +17,13 @@ Version 2 changes the default output to JSON. Existing scripts that expect the
 previous `MediRun: demo` text must add `--text`. The explicit `--json` option
 continues to work.
 
-The repository's semantic-release configuration recognizes these commit types:
+The following sample changes demonstrate the repository's release rules:
 
-| Change | Commit example | Version increment |
+| Change | Commit | Release |
 | --- | --- | --- |
-| Fix a bug | `fix: handle an empty service name` | Patch, for example `1.0.0` to `1.0.1` |
-| Add a compatible option | `feat: add JSON output to the demo` | Minor, for example `1.0.1` to `1.1.0` |
-| Make an incompatible change | `feat: make JSON the default output` with a `BREAKING CHANGE:` footer explaining the changed output | Major, for example `1.1.0` to `2.0.0` |
+| Patch | `fix(demo): normalize whitespace in service names` | [v1.1.1](https://github.com/tuanminhhoang/RLA-S2/releases/tag/v1.1.1) |
+| Minor | `feat(demo): add standalone release demonstration` | [v1.1.0](https://github.com/tuanminhhoang/RLA-S2/releases/tag/v1.1.0) |
+| Major | `feat(demo): use JSON output by default`, with a `BREAKING CHANGE:` footer | [v2.0.0](https://github.com/tuanminhhoang/RLA-S2/releases/tag/v2.0.0) |
 
-These rows illustrate release rules; they are not a claim that those three
-releases have been published. The workflow on `main` creates actual tags and
-GitHub releases from releasable commits. See [the release guide](../docs/RELEASING.md).
+The workflow on `main` creates the tags and GitHub releases from these commits.
+See [the release guide](../docs/RELEASING.md).
