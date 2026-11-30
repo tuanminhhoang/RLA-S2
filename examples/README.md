@@ -9,6 +9,9 @@ python examples/release_demo.py --service "MediRun Paris" --json
 
 The output is sample data, not a live health check.
 
+Service names normalize repeated spaces, tabs, and line breaks to a single space
+so text output stays on one line. A blank service name uses `MediRun`.
+
 The repository's semantic-release configuration recognizes these commit types:
 
 | Change | Commit example | Version increment |
