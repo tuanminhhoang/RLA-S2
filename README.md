@@ -195,3 +195,17 @@ password: demo
 - `FUNCTIONAL_SPECIFICATIONS.md` - functional specification
 - `HEURISTIC_JUSTIFICATION.md` - route planning explanation
 - `TEAM_ROLES.md` - team role template
+
+## Dependency Updates and Releases
+
+Renovate proposes dependency updates through pull requests. GitHub Actions checks
+the Python app before semantic-release creates version tags and GitHub releases
+from commits on `main`.
+
+Use `fix:` for a patch release, `feat:` for a minor release, and a
+`BREAKING CHANGE:` commit footer for a major release. The first release is
+`v1.0.0`. Release each assignment change separately to demonstrate all three
+version increments.
+
+See [the release setup guide](docs/RELEASING.md) for the first push, Renovate app
+installation, commit examples, and the assignment completion checklist.
